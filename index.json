@@ -436,17 +436,35 @@
    "icone": "francais",
    "parties": [
     {
-     "id": "grammaire",
-     "nom": "Grammaire",
+     "id": "p0",
+     "nom": "Lecture",
      "chapitres": [
       {
-       "id": "phrase",
-       "nom": "La phrase",
+       "id": "p0-c",
+       "nom": "Lecture",
        "lecons": [
         {
-         "id": "francais-6e-phrase-l1",
-         "titre": "La phrase",
-         "fichier": "francais/grammaire/l1.json",
+         "id": "francais-6e-01",
+         "titre": "Explication de texte : lecture cursive de « La case de mon père », extrait de L'enfant noir de Camara Laye",
+         "fichier": "francais/l01.json",
+         "exercices": 5
+        },
+        {
+         "id": "francais-6e-02",
+         "titre": "Explication de texte : comment contracte-t-on le SIDA ?",
+         "fichier": "francais/l02.json",
+         "exercices": 5
+        },
+        {
+         "id": "francais-6e-17",
+         "titre": "Explication de texte : un texte de dialogue",
+         "fichier": "francais/l17.json",
+         "exercices": 5
+        },
+        {
+         "id": "francais-6e-23",
+         "titre": "Explication de texte : un récit de voyage",
+         "fichier": "francais/l23.json",
          "exercices": 5
         }
        ]
@@ -454,13 +472,182 @@
      ]
     },
     {
-     "id": "conjugaison",
+     "id": "p1",
+     "nom": "Grammaire",
+     "chapitres": [
+      {
+       "id": "p1-c",
+       "nom": "Grammaire",
+       "lecons": [
+        {
+         "id": "francais-6e-03",
+         "titre": "L'expansion du groupe nominal",
+         "fichier": "francais/l03.json",
+         "exercices": 5
+        },
+        {
+         "id": "francais-6e-07",
+         "titre": "L'expansion du groupe verbal",
+         "fichier": "francais/l07.json",
+         "exercices": 5
+        },
+        {
+         "id": "francais-6e-11",
+         "titre": "Discours direct et discours indirect",
+         "fichier": "francais/l11.json",
+         "exercices": 5
+        },
+        {
+         "id": "francais-6e-15",
+         "titre": "Les types de phrases",
+         "fichier": "francais/l15.json",
+         "exercices": 5
+        },
+        {
+         "id": "francais-6e-18",
+         "titre": "Phrase simple et phrase complexe",
+         "fichier": "francais/l18.json",
+         "exercices": 5
+        },
+        {
+         "id": "francais-6e-22",
+         "titre": "La transformation passive",
+         "fichier": "francais/l22.json",
+         "exercices": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p2",
      "nom": "Conjugaison",
      "chapitres": [
       {
-       "id": "present",
-       "nom": "Le présent de l’indicatif",
-       "lecons": []
+       "id": "p2-c",
+       "nom": "Conjugaison",
+       "lecons": [
+        {
+         "id": "francais-6e-04",
+         "titre": "Valeurs et emploi du présent de l'indicatif",
+         "fichier": "francais/l04.json",
+         "exercices": 5
+        },
+        {
+         "id": "francais-6e-08",
+         "titre": "Valeurs et emploi de l'imparfait",
+         "fichier": "francais/l08.json",
+         "exercices": 5
+        },
+        {
+         "id": "francais-6e-12",
+         "titre": "La forme pronominale",
+         "fichier": "francais/l12.json",
+         "exercices": 5
+        },
+        {
+         "id": "francais-6e-19",
+         "titre": "Les temps employés dans le discours direct",
+         "fichier": "francais/l19.json",
+         "exercices": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p3",
+     "nom": "Orthographe",
+     "chapitres": [
+      {
+       "id": "p3-c",
+       "nom": "Orthographe",
+       "lecons": [
+        {
+         "id": "francais-6e-05",
+         "titre": "L'accord de l'adjectif qualificatif",
+         "fichier": "francais/l05.json",
+         "exercices": 5
+        },
+        {
+         "id": "francais-6e-13",
+         "titre": "L'orthographe de « c'est », « ses », « s'est » et « ces »",
+         "fichier": "francais/l13.json",
+         "exercices": 5
+        },
+        {
+         "id": "francais-6e-16",
+         "titre": "L'orthographe de « ce », « se » et « ceux »",
+         "fichier": "francais/l16.json",
+         "exercices": 5
+        },
+        {
+         "id": "francais-6e-21",
+         "titre": "La ponctuation dans le dialogue",
+         "fichier": "francais/l21.json",
+         "exercices": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p4",
+     "nom": "Vocabulaire",
+     "chapitres": [
+      {
+       "id": "p4-c",
+       "nom": "Vocabulaire",
+       "lecons": [
+        {
+         "id": "francais-6e-06",
+         "titre": "Vocabulaire des objets et des cadres (lieux)",
+         "fichier": "francais/l06.json",
+         "exercices": 5
+        },
+        {
+         "id": "francais-6e-09",
+         "titre": "L'antonymie",
+         "fichier": "francais/l09.json",
+         "exercices": 5
+        },
+        {
+         "id": "francais-6e-14",
+         "titre": "Les indicateurs spatio-temporels dans le récit",
+         "fichier": "francais/l14.json",
+         "exercices": 5
+        },
+        {
+         "id": "francais-6e-20",
+         "titre": "La synonymie",
+         "fichier": "francais/l20.json",
+         "exercices": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p5",
+     "nom": "Expression écrite",
+     "chapitres": [
+      {
+       "id": "p5-c",
+       "nom": "Expression écrite",
+       "lecons": [
+        {
+         "id": "francais-6e-10",
+         "titre": "Production d'un texte descriptif",
+         "fichier": "francais/l10.json",
+         "exercices": 5
+        },
+        {
+         "id": "francais-6e-24",
+         "titre": "Caractéristiques et production d'un dialogue",
+         "fichier": "francais/l24.json",
+         "exercices": 5
+        }
+       ]
       }
      ]
     }
