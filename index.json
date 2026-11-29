@@ -1,7 +1,7 @@
 {
  "classe": "6ème",
  "pays": "Burkina Faso",
- "version_contenu": "2.0",
+ "version_contenu": "3.0",
  "matieres": [
   {
    "id": "maths",
@@ -973,17 +973,161 @@
    "icone": "technologie",
    "parties": [
     {
-     "id": "materiaux",
+     "id": "p0",
+     "nom": "Les objets techniques",
+     "chapitres": [
+      {
+       "id": "p0-c",
+       "nom": "Les objets techniques",
+       "lecons": [
+        {
+         "id": "technologie-6e-01",
+         "titre": "Objet naturel et objet technique",
+         "fichier": "technologie/l01.json",
+         "exercices": 5
+        },
+        {
+         "id": "technologie-6e-02",
+         "titre": "Le besoin, la fonction d'usage et la fonction d'estime",
+         "fichier": "technologie/l02.json",
+         "exercices": 5
+        },
+        {
+         "id": "technologie-6e-03",
+         "titre": "Le fonctionnement d'un objet technique : fonctions techniques et composants",
+         "fichier": "technologie/l03.json",
+         "exercices": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p1",
      "nom": "Les matériaux",
      "chapitres": [
       {
-       "id": "materiaux",
+       "id": "p1-c",
        "nom": "Les matériaux",
        "lecons": [
         {
-         "id": "techno-6e-materiaux-l1",
-         "titre": "Les matériaux",
-         "fichier": "technologie/materiaux/l1.json",
+         "id": "technologie-6e-04",
+         "titre": "Les familles de matériaux",
+         "fichier": "technologie/l04.json",
+         "exercices": 5
+        },
+        {
+         "id": "technologie-6e-05",
+         "titre": "Les propriétés des matériaux et leur choix",
+         "fichier": "technologie/l05.json",
+         "exercices": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p2",
+     "nom": "Les énergies",
+     "chapitres": [
+      {
+       "id": "p2-c",
+       "nom": "Les énergies",
+       "lecons": [
+        {
+         "id": "technologie-6e-06",
+         "titre": "Les sources et les formes d'énergie",
+         "fichier": "technologie/l06.json",
+         "exercices": 5
+        },
+        {
+         "id": "technologie-6e-07",
+         "titre": "Le stockage, la distribution et la transformation de l'énergie",
+         "fichier": "technologie/l07.json",
+         "exercices": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p3",
+     "nom": "L'évolution des objets techniques",
+     "chapitres": [
+      {
+       "id": "p3-c",
+       "nom": "L'évolution des objets techniques",
+       "lecons": [
+        {
+         "id": "technologie-6e-08",
+         "titre": "L'évolution des objets techniques dans le temps",
+         "fichier": "technologie/l08.json",
+         "exercices": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p4",
+     "nom": "La représentation technique",
+     "chapitres": [
+      {
+       "id": "p4-c",
+       "nom": "La représentation technique",
+       "lecons": [
+        {
+         "id": "technologie-6e-09",
+         "titre": "Le croquis et le dessin technique",
+         "fichier": "technologie/l09.json",
+         "exercices": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p5",
+     "nom": "L'information et le numérique",
+     "chapitres": [
+      {
+       "id": "p5-c",
+       "nom": "L'information et le numérique",
+       "lecons": [
+        {
+         "id": "technologie-6e-10",
+         "titre": "L'ordinateur et ses périphériques",
+         "fichier": "technologie/l10.json",
+         "exercices": 5
+        },
+        {
+         "id": "technologie-6e-11",
+         "titre": "Internet et la recherche de l'information",
+         "fichier": "technologie/l11.json",
+         "exercices": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p6",
+     "nom": "La réalisation",
+     "chapitres": [
+      {
+       "id": "p6-c",
+       "nom": "La réalisation",
+       "lecons": [
+        {
+         "id": "technologie-6e-12",
+         "titre": "L'atelier : outillage, mesures et sécurité",
+         "fichier": "technologie/l12.json",
+         "exercices": 5
+        },
+        {
+         "id": "technologie-6e-13",
+         "titre": "Concevoir et réaliser un objet technique : la démarche de projet",
+         "fichier": "technologie/l13.json",
          "exercices": 5
         }
        ]
@@ -1186,17 +1330,221 @@
    "icone": "ecp",
    "parties": [
     {
-     "id": "citoyen",
-     "nom": "Le citoyen",
+     "id": "p0",
+     "nom": "La sécurité routière",
      "chapitres": [
       {
-       "id": "droits",
-       "nom": "Droits et devoirs",
+       "id": "p0-c",
+       "nom": "La sécurité routière",
        "lecons": [
         {
-         "id": "ecp-6e-droits-devoirs-l1",
-         "titre": "Droits et devoirs du citoyen",
-         "fichier": "ecp/citoyen/l1.json",
+         "id": "ecp-6e-01",
+         "titre": "La sécurité routière : définition, types de routes et parties de la route",
+         "fichier": "ecp/l01.json",
+         "exercices": 5
+        },
+        {
+         "id": "ecp-6e-02",
+         "titre": "La signalisation routière",
+         "fichier": "ecp/l02.json",
+         "exercices": 5
+        },
+        {
+         "id": "ecp-6e-03",
+         "titre": "La circulation routière : les bonnes pratiques",
+         "fichier": "ecp/l03.json",
+         "exercices": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p1",
+     "nom": "La connaissance de l'établissement",
+     "chapitres": [
+      {
+       "id": "p1-c",
+       "nom": "La connaissance de l'établissement",
+       "lecons": [
+        {
+         "id": "ecp-6e-04",
+         "titre": "L'établissement scolaire : présentation et personnel",
+         "fichier": "ecp/l04.json",
+         "exercices": 5
+        },
+        {
+         "id": "ecp-6e-05",
+         "titre": "Le règlement intérieur et les instances de l'établissement",
+         "fichier": "ecp/l05.json",
+         "exercices": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p2",
+     "nom": "L'hygiène",
+     "chapitres": [
+      {
+       "id": "p2-c",
+       "nom": "L'hygiène",
+       "lecons": [
+        {
+         "id": "ecp-6e-06",
+         "titre": "L'hygiène corporelle et vestimentaire",
+         "fichier": "ecp/l06.json",
+         "exercices": 5
+        },
+        {
+         "id": "ecp-6e-07",
+         "titre": "L'hygiène du cadre de vie et la propreté",
+         "fichier": "ecp/l07.json",
+         "exercices": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p3",
+     "nom": "Le civisme en milieu scolaire",
+     "chapitres": [
+      {
+       "id": "p3-c",
+       "nom": "Le civisme en milieu scolaire",
+       "lecons": [
+        {
+         "id": "ecp-6e-08",
+         "titre": "Le civisme : définition et exemples en milieu scolaire",
+         "fichier": "ecp/l08.json",
+         "exercices": 5
+        },
+        {
+         "id": "ecp-6e-09",
+         "titre": "L'importance de l'école et la gestion du temps",
+         "fichier": "ecp/l09.json",
+         "exercices": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p4",
+     "nom": "Les bonnes habitudes et les vertus",
+     "chapitres": [
+      {
+       "id": "p4-c",
+       "nom": "Les bonnes habitudes et les vertus",
+       "lecons": [
+        {
+         "id": "ecp-6e-10",
+         "titre": "La solidarité et les bonnes relations interpersonnelles",
+         "fichier": "ecp/l10.json",
+         "exercices": 5
+        },
+        {
+         "id": "ecp-6e-11",
+         "titre": "L'éducation sociale et financière : gérer ses biens",
+         "fichier": "ecp/l11.json",
+         "exercices": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p5",
+     "nom": "L'administration locale",
+     "chapitres": [
+      {
+       "id": "p5-c",
+       "nom": "L'administration locale",
+       "lecons": [
+        {
+         "id": "ecp-6e-12",
+         "titre": "L'administration au niveau du village ou du secteur et de la commune",
+         "fichier": "ecp/l12.json",
+         "exercices": 5
+        },
+        {
+         "id": "ecp-6e-13",
+         "titre": "L'administration au niveau du département et de la province",
+         "fichier": "ecp/l13.json",
+         "exercices": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p6",
+     "nom": "Les droits et devoirs des enfants",
+     "chapitres": [
+      {
+       "id": "p6-c",
+       "nom": "Les droits et devoirs des enfants",
+       "lecons": [
+        {
+         "id": "ecp-6e-14",
+         "titre": "Les droits de l'enfant",
+         "fichier": "ecp/l14.json",
+         "exercices": 5
+        },
+        {
+         "id": "ecp-6e-15",
+         "titre": "Les droits de la petite fille et les devoirs de l'enfant",
+         "fichier": "ecp/l15.json",
+         "exercices": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p7",
+     "nom": "Les réseaux sociaux et la télévision",
+     "chapitres": [
+      {
+       "id": "p7-c",
+       "nom": "Les réseaux sociaux et la télévision",
+       "lecons": [
+        {
+         "id": "ecp-6e-16",
+         "titre": "Les réseaux sociaux : avantages et inconvénients",
+         "fichier": "ecp/l16.json",
+         "exercices": 5
+        },
+        {
+         "id": "ecp-6e-17",
+         "titre": "La télévision et les programmes télévisuels",
+         "fichier": "ecp/l17.json",
+         "exercices": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p8",
+     "nom": "Les problèmes d'environnement",
+     "chapitres": [
+      {
+       "id": "p8-c",
+       "nom": "Les problèmes d'environnement",
+       "lecons": [
+        {
+         "id": "ecp-6e-18",
+         "titre": "La notion d'environnement et la dégradation de l'environnement",
+         "fichier": "ecp/l18.json",
+         "exercices": 5
+        },
+        {
+         "id": "ecp-6e-19",
+         "titre": "Les mesures de lutte contre la dégradation de l'environnement",
+         "fichier": "ecp/l19.json",
          "exercices": 5
         }
        ]
@@ -1211,17 +1559,143 @@
    "icone": "eps",
    "parties": [
     {
-     "id": "athletisme",
-     "nom": "Athlétisme",
+     "id": "p0",
+     "nom": "L'EPS et ses activités",
      "chapitres": [
       {
-       "id": "course",
-       "nom": "La course",
+       "id": "p0-c",
+       "nom": "L'EPS et ses activités",
        "lecons": [
         {
-         "id": "eps-6e-course-l1",
-         "titre": "La course",
-         "fichier": "eps/athletisme/l1.json",
+         "id": "eps-6e-01",
+         "titre": "L'éducation physique et sportive et les APSA",
+         "fichier": "eps/l01.json",
+         "exercices": 5
+        },
+        {
+         "id": "eps-6e-02",
+         "titre": "L'association sportive et l'USSU-BF",
+         "fichier": "eps/l02.json",
+         "exercices": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p1",
+     "nom": "L'athlétisme",
+     "chapitres": [
+      {
+       "id": "p1-c",
+       "nom": "L'athlétisme",
+       "lecons": [
+        {
+         "id": "eps-6e-03",
+         "titre": "L'athlétisme et ses trois familles d'activités",
+         "fichier": "eps/l03.json",
+         "exercices": 5
+        },
+        {
+         "id": "eps-6e-04",
+         "titre": "La course de vitesse",
+         "fichier": "eps/l04.json",
+         "exercices": 5
+        },
+        {
+         "id": "eps-6e-05",
+         "titre": "La course d'endurance",
+         "fichier": "eps/l05.json",
+         "exercices": 5
+        },
+        {
+         "id": "eps-6e-06",
+         "titre": "Les relais et les courses de haies",
+         "fichier": "eps/l06.json",
+         "exercices": 5
+        },
+        {
+         "id": "eps-6e-07",
+         "titre": "Le saut en longueur",
+         "fichier": "eps/l07.json",
+         "exercices": 5
+        },
+        {
+         "id": "eps-6e-08",
+         "titre": "Le saut en hauteur",
+         "fichier": "eps/l08.json",
+         "exercices": 5
+        },
+        {
+         "id": "eps-6e-09",
+         "titre": "Les lancers : techniques et règles de sécurité",
+         "fichier": "eps/l09.json",
+         "exercices": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p2",
+     "nom": "La gymnastique au sol",
+     "chapitres": [
+      {
+       "id": "p2-c",
+       "nom": "La gymnastique au sol",
+       "lecons": [
+        {
+         "id": "eps-6e-10",
+         "titre": "La gymnastique au sol : éléments et enchaînements",
+         "fichier": "eps/l10.json",
+         "exercices": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p3",
+     "nom": "Les sports collectifs",
+     "chapitres": [
+      {
+       "id": "p3-c",
+       "nom": "Les sports collectifs",
+       "lecons": [
+        {
+         "id": "eps-6e-11",
+         "titre": "Le football et le handball",
+         "fichier": "eps/l11.json",
+         "exercices": 5
+        },
+        {
+         "id": "eps-6e-12",
+         "titre": "Le basket-ball et le volley-ball",
+         "fichier": "eps/l12.json",
+         "exercices": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p4",
+     "nom": "Les valeurs du sport",
+     "chapitres": [
+      {
+       "id": "p4-c",
+       "nom": "Les valeurs du sport",
+       "lecons": [
+        {
+         "id": "eps-6e-13",
+         "titre": "Le fair-play, les règles et l'arbitrage",
+         "fichier": "eps/l13.json",
+         "exercices": 5
+        },
+        {
+         "id": "eps-6e-14",
+         "titre": "L'échauffement, la récupération et l'hygiène du sportif",
+         "fichier": "eps/l14.json",
          "exercices": 5
         }
        ]
