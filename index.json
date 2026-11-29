@@ -1,7 +1,7 @@
 {
  "classe": "6ème",
  "pays": "Burkina Faso",
- "version_contenu": "1.0",
+ "version_contenu": "2.0",
  "matieres": [
   {
    "id": "maths",
@@ -13,25 +13,145 @@
      "nom": "Numérique",
      "chapitres": [
       {
-       "id": "numeration",
-       "nom": "Numération décimale",
+       "id": "c5",
+       "nom": "Entiers et décimaux positifs, opérations",
        "lecons": [
         {
-         "id": "maths-6e-numeration-l1",
-         "titre": "Chiffres et nombres",
-         "fichier": "maths/numeration/l1.json",
+         "id": "maths-6e-c5-l1",
+         "titre": "Entiers naturels et décimaux positifs",
+         "fichier": "maths/c5/l1.json",
+         "exercices": 5
+        },
+        {
+         "id": "maths-6e-c5-l2",
+         "titre": "Sens et techniques des opérations",
+         "fichier": "maths/c5/l2.json",
+         "exercices": 5
+        },
+        {
+         "id": "maths-6e-c5-l3",
+         "titre": "Propriétés des opérations",
+         "fichier": "maths/c5/l3.json",
          "exercices": 5
         }
        ]
       },
       {
-       "id": "operations",
-       "nom": "Les quatre opérations",
+       "id": "c6",
+       "nom": "Comparaison et rangement",
        "lecons": [
         {
-         "id": "maths-6e-numeration-l2",
-         "titre": "Addition et soustraction",
-         "fichier": "maths/numeration/l2.json",
+         "id": "maths-6e-c6-l1",
+         "titre": "Comparaison de deux nombres",
+         "fichier": "maths/c6/l1.json",
+         "exercices": 5
+        },
+        {
+         "id": "maths-6e-c6-l2",
+         "titre": "Approximation décimale et ordre de grandeur",
+         "fichier": "maths/c6/l2.json",
+         "exercices": 5
+        }
+       ]
+      },
+      {
+       "id": "c11",
+       "nom": "Fractions",
+       "lecons": [
+        {
+         "id": "maths-6e-c11-l1",
+         "titre": "Introduction aux fractions",
+         "fichier": "maths/c11/l1.json",
+         "exercices": 5
+        },
+        {
+         "id": "maths-6e-c11-l2",
+         "titre": "Opérations sur les fractions",
+         "fichier": "maths/c11/l2.json",
+         "exercices": 5
+        }
+       ]
+      },
+      {
+       "id": "c12",
+       "nom": "Nombres relatifs",
+       "lecons": [
+        {
+         "id": "maths-6e-c12-l1",
+         "titre": "Introduction aux nombres relatifs",
+         "fichier": "maths/c12/l1.json",
+         "exercices": 5
+        },
+        {
+         "id": "maths-6e-c12-l2",
+         "titre": "Ensemble des entiers relatifs",
+         "fichier": "maths/c12/l2.json",
+         "exercices": 5
+        },
+        {
+         "id": "maths-6e-c12-l3",
+         "titre": "Ensemble des décimaux relatifs",
+         "fichier": "maths/c12/l3.json",
+         "exercices": 5
+        },
+        {
+         "id": "maths-6e-c12-l4",
+         "titre": "Rangement des nombres relatifs",
+         "fichier": "maths/c12/l4.json",
+         "exercices": 5
+        },
+        {
+         "id": "maths-6e-c12-l5",
+         "titre": "Addition de deux nombres relatifs",
+         "fichier": "maths/c12/l5.json",
+         "exercices": 5
+        }
+       ]
+      },
+      {
+       "id": "c13",
+       "nom": "Relations et fonctions",
+       "lecons": [
+        {
+         "id": "maths-6e-c13-l1",
+         "titre": "Notions de relation et de fonction",
+         "fichier": "maths/c13/l1.json",
+         "exercices": 5
+        },
+        {
+         "id": "maths-6e-c13-l2",
+         "titre": "Représentations d'une fonction",
+         "fichier": "maths/c13/l2.json",
+         "exercices": 5
+        }
+       ]
+      },
+      {
+       "id": "c14",
+       "nom": "Proportionnalité",
+       "lecons": [
+        {
+         "id": "maths-6e-c14-l1",
+         "titre": "Suites proportionnelles",
+         "fichier": "maths/c14/l1.json",
+         "exercices": 5
+        },
+        {
+         "id": "maths-6e-c14-l2",
+         "titre": "Représentations graphiques de la proportionnalité",
+         "fichier": "maths/c14/l2.json",
+         "exercices": 5
+        },
+        {
+         "id": "maths-6e-c14-l3",
+         "titre": "Quatrième proportionnelle",
+         "fichier": "maths/c14/l3.json",
+         "exercices": 5
+        },
+        {
+         "id": "maths-6e-c14-l4",
+         "titre": "Situations de proportionnalité",
+         "fichier": "maths/c14/l4.json",
          "exercices": 5
         }
        ]
@@ -43,20 +163,268 @@
      "nom": "Géométrie",
      "chapitres": [
       {
-       "id": "droites",
-       "nom": "Droites, demi-droites, segments",
-       "lecons": []
-      }
-     ]
-    },
-    {
-     "id": "donnees",
-     "nom": "Organisation de données",
-     "chapitres": [
+       "id": "c1",
+       "nom": "Éléments de géométrie",
+       "lecons": [
+        {
+         "id": "maths-6e-c1-l1",
+         "titre": "Droites, demi-droites et segments",
+         "fichier": "maths/c1/l1.json",
+         "exercices": 5
+        },
+        {
+         "id": "maths-6e-c1-l2",
+         "titre": "Positions relatives de deux droites",
+         "fichier": "maths/c1/l2.json",
+         "exercices": 5
+        }
+       ]
+      },
       {
-       "id": "tableaux",
-       "nom": "Tableaux et diagrammes",
-       "lecons": []
+       "id": "c2",
+       "nom": "Angles",
+       "lecons": [
+        {
+         "id": "maths-6e-c2-l1",
+         "titre": "Mesure d'un angle",
+         "fichier": "maths/c2/l1.json",
+         "exercices": 5
+        },
+        {
+         "id": "maths-6e-c2-l2",
+         "titre": "Bissectrice d'un angle",
+         "fichier": "maths/c2/l2.json",
+         "exercices": 5
+        },
+        {
+         "id": "maths-6e-c2-l3",
+         "titre": "Vocabulaire des angles",
+         "fichier": "maths/c2/l3.json",
+         "exercices": 5
+        }
+       ]
+      },
+      {
+       "id": "c3",
+       "nom": "Parallélogramme",
+       "lecons": [
+        {
+         "id": "maths-6e-c3-l1",
+         "titre": "Dessins et définitions du parallélogramme",
+         "fichier": "maths/c3/l1.json",
+         "exercices": 5
+        },
+        {
+         "id": "maths-6e-c3-l2",
+         "titre": "Propriétés du parallélogramme",
+         "fichier": "maths/c3/l2.json",
+         "exercices": 5
+        },
+        {
+         "id": "maths-6e-c3-l3",
+         "titre": "Formule de l'aire du parallélogramme",
+         "fichier": "maths/c3/l3.json",
+         "exercices": 5
+        },
+        {
+         "id": "maths-6e-c3-l4",
+         "titre": "Activités de construction du parallélogramme",
+         "fichier": "maths/c3/l4.json",
+         "exercices": 5
+        }
+       ]
+      },
+      {
+       "id": "c4",
+       "nom": "Parallélogrammes particuliers et trapèze",
+       "lecons": [
+        {
+         "id": "maths-6e-c4-l1",
+         "titre": "Le rectangle",
+         "fichier": "maths/c4/l1.json",
+         "exercices": 5
+        },
+        {
+         "id": "maths-6e-c4-l2",
+         "titre": "Le carré",
+         "fichier": "maths/c4/l2.json",
+         "exercices": 5
+        },
+        {
+         "id": "maths-6e-c4-l3",
+         "titre": "Le losange",
+         "fichier": "maths/c4/l3.json",
+         "exercices": 5
+        },
+        {
+         "id": "maths-6e-c4-l4",
+         "titre": "Le trapèze",
+         "fichier": "maths/c4/l4.json",
+         "exercices": 5
+        },
+        {
+         "id": "maths-6e-c4-l5",
+         "titre": "Périmètres et aires des parallélogrammes particuliers et du trapèze",
+         "fichier": "maths/c4/l5.json",
+         "exercices": 5
+        }
+       ]
+      },
+      {
+       "id": "c7",
+       "nom": "Triangle",
+       "lecons": [
+        {
+         "id": "maths-6e-c7-l1",
+         "titre": "Dessins et définitions du triangle",
+         "fichier": "maths/c7/l1.json",
+         "exercices": 5
+        },
+        {
+         "id": "maths-6e-c7-l2",
+         "titre": "Droites particulières du triangle",
+         "fichier": "maths/c7/l2.json",
+         "exercices": 5
+        },
+        {
+         "id": "maths-6e-c7-l3",
+         "titre": "Formule de l'aire du triangle",
+         "fichier": "maths/c7/l3.json",
+         "exercices": 5
+        },
+        {
+         "id": "maths-6e-c7-l4",
+         "titre": "Activités de construction du triangle",
+         "fichier": "maths/c7/l4.json",
+         "exercices": 5
+        }
+       ]
+      },
+      {
+       "id": "c8",
+       "nom": "Cercle et disque",
+       "lecons": [
+        {
+         "id": "maths-6e-c8-l1",
+         "titre": "Construction du cercle et du disque",
+         "fichier": "maths/c8/l1.json",
+         "exercices": 5
+        },
+        {
+         "id": "maths-6e-c8-l2",
+         "titre": "Périmètre du cercle et aire du disque",
+         "fichier": "maths/c8/l2.json",
+         "exercices": 5
+        }
+       ]
+      },
+      {
+       "id": "c9",
+       "nom": "Médiatrice",
+       "lecons": [
+        {
+         "id": "maths-6e-c9-l1",
+         "titre": "Définition de la médiatrice",
+         "fichier": "maths/c9/l1.json",
+         "exercices": 5
+        },
+        {
+         "id": "maths-6e-c9-l2",
+         "titre": "Propriétés de la médiatrice",
+         "fichier": "maths/c9/l2.json",
+         "exercices": 5
+        },
+        {
+         "id": "maths-6e-c9-l3",
+         "titre": "Médiatrice d'un triangle",
+         "fichier": "maths/c9/l3.json",
+         "exercices": 5
+        },
+        {
+         "id": "maths-6e-c9-l4",
+         "titre": "Construction de la médiatrice à la règle et au compas",
+         "fichier": "maths/c9/l4.json",
+         "exercices": 5
+        }
+       ]
+      },
+      {
+       "id": "c10",
+       "nom": "Symétrie orthogonale",
+       "lecons": [
+        {
+         "id": "maths-6e-c10-l1",
+         "titre": "Figures symétriques",
+         "fichier": "maths/c10/l1.json",
+         "exercices": 5
+        },
+        {
+         "id": "maths-6e-c10-l2",
+         "titre": "Symétrique d'un point",
+         "fichier": "maths/c10/l2.json",
+         "exercices": 5
+        },
+        {
+         "id": "maths-6e-c10-l3",
+         "titre": "Axes de symétrie d'une figure",
+         "fichier": "maths/c10/l3.json",
+         "exercices": 5
+        },
+        {
+         "id": "maths-6e-c10-l4",
+         "titre": "Figures usuelles admettant un axe de symétrie",
+         "fichier": "maths/c10/l4.json",
+         "exercices": 5
+        }
+       ]
+      },
+      {
+       "id": "c15",
+       "nom": "Repérage dans le plan",
+       "lecons": [
+        {
+         "id": "maths-6e-c15-l1",
+         "titre": "Repérage sur la droite",
+         "fichier": "maths/c15/l1.json",
+         "exercices": 5
+        },
+        {
+         "id": "maths-6e-c15-l2",
+         "titre": "Repérage dans le plan",
+         "fichier": "maths/c15/l2.json",
+         "exercices": 5
+        }
+       ]
+      },
+      {
+       "id": "c16",
+       "nom": "Parallélépipède rectangle et cube",
+       "lecons": [
+        {
+         "id": "maths-6e-c16-l1",
+         "titre": "Représentation en cavalière du cube",
+         "fichier": "maths/c16/l1.json",
+         "exercices": 5
+        },
+        {
+         "id": "maths-6e-c16-l2",
+         "titre": "Représentation en cavalière du parallélépipède rectangle",
+         "fichier": "maths/c16/l2.json",
+         "exercices": 5
+        },
+        {
+         "id": "maths-6e-c16-l3",
+         "titre": "Formules de volumes",
+         "fichier": "maths/c16/l3.json",
+         "exercices": 5
+        },
+        {
+         "id": "maths-6e-c16-l4",
+         "titre": "Construction de patrons",
+         "fichier": "maths/c16/l4.json",
+         "exercices": 5
+        }
+       ]
       }
      ]
     }
