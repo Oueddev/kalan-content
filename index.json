@@ -659,17 +659,191 @@
    "icone": "anglais",
    "parties": [
     {
-     "id": "greetings",
-     "nom": "Greetings and introductions",
+     "id": "p0",
+     "nom": "Speaking",
      "chapitres": [
       {
-       "id": "hello",
-       "nom": "Saying hello",
+       "id": "p0-c",
+       "nom": "Speaking",
        "lecons": [
         {
-         "id": "anglais-6e-greetings-l1",
-         "titre": "Greetings and introductions",
-         "fichier": "anglais/greetings/l1.json",
+         "id": "anglais-6e-01",
+         "titre": "Formal and informal greetings",
+         "fichier": "anglais/l01.json",
+         "exercices": 5
+        },
+        {
+         "id": "anglais-6e-20",
+         "titre": "Time expressions with the simple past",
+         "fichier": "anglais/l20.json",
+         "exercices": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p1",
+     "nom": "Grammar",
+     "chapitres": [
+      {
+       "id": "p1-c",
+       "nom": "Grammar",
+       "lecons": [
+        {
+         "id": "anglais-6e-02",
+         "titre": "The simple present of « to be » and « to have » (affirmative)",
+         "fichier": "anglais/l02.json",
+         "exercices": 5
+        },
+        {
+         "id": "anglais-6e-03",
+         "titre": "Personal pronouns (subject)",
+         "fichier": "anglais/l03.json",
+         "exercices": 5
+        },
+        {
+         "id": "anglais-6e-04",
+         "titre": "Possessive adjectives",
+         "fichier": "anglais/l04.json",
+         "exercices": 5
+        },
+        {
+         "id": "anglais-6e-07",
+         "titre": "Possessive pronouns",
+         "fichier": "anglais/l07.json",
+         "exercices": 5
+        },
+        {
+         "id": "anglais-6e-08",
+         "titre": "Demonstrative pronouns",
+         "fichier": "anglais/l08.json",
+         "exercices": 5
+        },
+        {
+         "id": "anglais-6e-10",
+         "titre": "Prepositions of place",
+         "fichier": "anglais/l10.json",
+         "exercices": 5
+        },
+        {
+         "id": "anglais-6e-12",
+         "titre": "Present progressive (affirmative)",
+         "fichier": "anglais/l12.json",
+         "exercices": 5
+        },
+        {
+         "id": "anglais-6e-13",
+         "titre": "Present progressive (interrogative)",
+         "fichier": "anglais/l13.json",
+         "exercices": 5
+        },
+        {
+         "id": "anglais-6e-15",
+         "titre": "Formation of the simple future",
+         "fichier": "anglais/l15.json",
+         "exercices": 5
+        },
+        {
+         "id": "anglais-6e-16",
+         "titre": "The simple future: different forms",
+         "fichier": "anglais/l16.json",
+         "exercices": 5
+        },
+        {
+         "id": "anglais-6e-18",
+         "titre": "The simple past: different forms",
+         "fichier": "anglais/l18.json",
+         "exercices": 5
+        },
+        {
+         "id": "anglais-6e-19",
+         "titre": "The simple past (affirmative)",
+         "fichier": "anglais/l19.json",
+         "exercices": 5
+        },
+        {
+         "id": "anglais-6e-21",
+         "titre": "The comparative of equality",
+         "fichier": "anglais/l21.json",
+         "exercices": 5
+        },
+        {
+         "id": "anglais-6e-22",
+         "titre": "The comparative of inferiority",
+         "fichier": "anglais/l22.json",
+         "exercices": 5
+        },
+        {
+         "id": "anglais-6e-23",
+         "titre": "The comparative of superiority",
+         "fichier": "anglais/l23.json",
+         "exercices": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p2",
+     "nom": "Vocabulary",
+     "chapitres": [
+      {
+       "id": "p2-c",
+       "nom": "Vocabulary",
+       "lecons": [
+        {
+         "id": "anglais-6e-05",
+         "titre": "My schoolbag",
+         "fichier": "anglais/l05.json",
+         "exercices": 5
+        },
+        {
+         "id": "anglais-6e-06",
+         "titre": "In my classroom",
+         "fichier": "anglais/l06.json",
+         "exercices": 5
+        },
+        {
+         "id": "anglais-6e-09",
+         "titre": "Cardinal numbers",
+         "fichier": "anglais/l09.json",
+         "exercices": 5
+        },
+        {
+         "id": "anglais-6e-11",
+         "titre": "Days of the week",
+         "fichier": "anglais/l11.json",
+         "exercices": 5
+        },
+        {
+         "id": "anglais-6e-14",
+         "titre": "Parts of the day",
+         "fichier": "anglais/l14.json",
+         "exercices": 5
+        },
+        {
+         "id": "anglais-6e-17",
+         "titre": "Telling the time",
+         "fichier": "anglais/l17.json",
+         "exercices": 5
+        },
+        {
+         "id": "anglais-6e-24",
+         "titre": "Describing mood and physical appearance",
+         "fichier": "anglais/l24.json",
+         "exercices": 5
+        },
+        {
+         "id": "anglais-6e-25",
+         "titre": "The computer",
+         "fichier": "anglais/l25.json",
+         "exercices": 5
+        },
+        {
+         "id": "anglais-6e-26",
+         "titre": "Means of information",
+         "fichier": "anglais/l26.json",
          "exercices": 5
         }
        ]
@@ -684,17 +858,107 @@
    "icone": "svt",
    "parties": [
     {
-     "id": "milieu",
-     "nom": "Le milieu de vie",
+     "id": "p0",
+     "nom": "L'appareil végétatif",
      "chapitres": [
       {
-       "id": "sol",
-       "nom": "Le sol",
+       "id": "p0-c",
+       "nom": "L'appareil végétatif",
        "lecons": [
         {
-         "id": "svt-6e-sol-l1",
-         "titre": "Le sol",
-         "fichier": "svt/milieu/l1.json",
+         "id": "svt-6e-01",
+         "titre": "Définition et description de l'appareil végétatif",
+         "fichier": "svt/l01.json",
+         "exercices": 5
+        },
+        {
+         "id": "svt-6e-02",
+         "titre": "Les racines",
+         "fichier": "svt/l02.json",
+         "exercices": 5
+        },
+        {
+         "id": "svt-6e-03",
+         "titre": "Les tiges",
+         "fichier": "svt/l03.json",
+         "exercices": 5
+        },
+        {
+         "id": "svt-6e-04",
+         "titre": "Les feuilles : description de la feuille",
+         "fichier": "svt/l04.json",
+         "exercices": 5
+        },
+        {
+         "id": "svt-6e-05",
+         "titre": "Les feuilles : les différents types de feuilles",
+         "fichier": "svt/l05.json",
+         "exercices": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p1",
+     "nom": "La fleur",
+     "chapitres": [
+      {
+       "id": "p1-c",
+       "nom": "La fleur",
+       "lecons": [
+        {
+         "id": "svt-6e-06",
+         "titre": "Organisation de la fleur : les organes protecteurs",
+         "fichier": "svt/l06.json",
+         "exercices": 5
+        },
+        {
+         "id": "svt-6e-07",
+         "titre": "Organisation de la fleur : les organes reproducteurs",
+         "fichier": "svt/l07.json",
+         "exercices": 5
+        },
+        {
+         "id": "svt-6e-08",
+         "titre": "Les différents types de fleurs",
+         "fichier": "svt/l08.json",
+         "exercices": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p2",
+     "nom": "Le fruit et la graine",
+     "chapitres": [
+      {
+       "id": "p2-c",
+       "nom": "Le fruit et la graine",
+       "lecons": [
+        {
+         "id": "svt-6e-09",
+         "titre": "Le fruit : description du fruit",
+         "fichier": "svt/l09.json",
+         "exercices": 5
+        },
+        {
+         "id": "svt-6e-10",
+         "titre": "Les fruits secs",
+         "fichier": "svt/l10.json",
+         "exercices": 5
+        },
+        {
+         "id": "svt-6e-11",
+         "titre": "Les fruits charnus",
+         "fichier": "svt/l11.json",
+         "exercices": 5
+        },
+        {
+         "id": "svt-6e-12",
+         "titre": "Description et différents types de graines",
+         "fichier": "svt/l12.json",
          "exercices": 5
         }
        ]
@@ -734,17 +998,83 @@
    "icone": "histoire",
    "parties": [
     {
-     "id": "prehistoire",
-     "nom": "La préhistoire",
+     "id": "p0",
+     "nom": "Introduction à l'histoire",
      "chapitres": [
       {
-       "id": "hommes",
-       "nom": "Les premiers hommes",
+       "id": "p0-c",
+       "nom": "Introduction à l'histoire",
        "lecons": [
         {
-         "id": "histoire-6e-premiers-hommes-l1",
-         "titre": "Les premiers hommes",
-         "fichier": "histoire/prehistoire/l1.json",
+         "id": "histoire-6e-01",
+         "titre": "Définition et sources de l'histoire",
+         "fichier": "histoire/l01.json",
+         "exercices": 5
+        },
+        {
+         "id": "histoire-6e-02",
+         "titre": "Le temps historique",
+         "fichier": "histoire/l02.json",
+         "exercices": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p1",
+     "nom": "La préhistoire au Burkina Faso et en Afrique",
+     "chapitres": [
+      {
+       "id": "p1-c",
+       "nom": "La préhistoire au Burkina Faso et en Afrique",
+       "lecons": [
+        {
+         "id": "histoire-6e-03",
+         "titre": "Le paléolithique au Burkina Faso et en Afrique",
+         "fichier": "histoire/l03.json",
+         "exercices": 5
+        },
+        {
+         "id": "histoire-6e-04",
+         "titre": "Le néolithique au Burkina Faso et en Afrique",
+         "fichier": "histoire/l04.json",
+         "exercices": 5
+        },
+        {
+         "id": "histoire-6e-05",
+         "titre": "La métallurgie ancienne au Burkina Faso et en Afrique",
+         "fichier": "histoire/l05.json",
+         "exercices": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p2",
+     "nom": "Les civilisations anciennes",
+     "chapitres": [
+      {
+       "id": "p2-c",
+       "nom": "Les civilisations anciennes",
+       "lecons": [
+        {
+         "id": "histoire-6e-06",
+         "titre": "L'Égypte antique : présentation et évolution historique",
+         "fichier": "histoire/l06.json",
+         "exercices": 5
+        },
+        {
+         "id": "histoire-6e-07",
+         "titre": "La civilisation égyptienne : société et organisation politique",
+         "fichier": "histoire/l07.json",
+         "exercices": 5
+        },
+        {
+         "id": "histoire-6e-08",
+         "titre": "Le christianisme",
+         "fichier": "histoire/l08.json",
          "exercices": 5
         }
        ]
@@ -759,17 +1089,89 @@
    "icone": "geographie",
    "parties": [
     {
-     "id": "bf",
-     "nom": "Le Burkina Faso",
+     "id": "p0",
+     "nom": "La géographie, science de l'espace",
      "chapitres": [
       {
-       "id": "relief",
-       "nom": "Le relief",
+       "id": "p0-c",
+       "nom": "La géographie, science de l'espace",
        "lecons": [
         {
-         "id": "geo-6e-relief-l1",
-         "titre": "Le relief du Burkina Faso",
-         "fichier": "geographie/bf/l1.json",
+         "id": "geographie-6e-01",
+         "titre": "La géographie : définition, objet et utilité",
+         "fichier": "geographie/l01.json",
+         "exercices": 5
+        },
+        {
+         "id": "geographie-6e-02",
+         "titre": "Les domaines et branches de la géographie",
+         "fichier": "geographie/l02.json",
+         "exercices": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p1",
+     "nom": "Le milieu naturel du Burkina Faso",
+     "chapitres": [
+      {
+       "id": "p1-c",
+       "nom": "Le milieu naturel du Burkina Faso",
+       "lecons": [
+        {
+         "id": "geographie-6e-03",
+         "titre": "Les types de reliefs et de sols du Burkina Faso",
+         "fichier": "geographie/l03.json",
+         "exercices": 5
+        },
+        {
+         "id": "geographie-6e-04",
+         "titre": "Les zones climatiques du Burkina Faso",
+         "fichier": "geographie/l04.json",
+         "exercices": 5
+        },
+        {
+         "id": "geographie-6e-05",
+         "titre": "Les types de végétation du Burkina Faso",
+         "fichier": "geographie/l05.json",
+         "exercices": 5
+        },
+        {
+         "id": "geographie-6e-06",
+         "titre": "Les cours d'eau du Burkina Faso",
+         "fichier": "geographie/l06.json",
+         "exercices": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p2",
+     "nom": "La Terre et son repérage",
+     "chapitres": [
+      {
+       "id": "p2-c",
+       "nom": "La Terre et son repérage",
+       "lecons": [
+        {
+         "id": "geographie-6e-07",
+         "titre": "La Terre : forme et dimensions",
+         "fichier": "geographie/l07.json",
+         "exercices": 5
+        },
+        {
+         "id": "geographie-6e-08",
+         "titre": "Orientation et localisation d'un point à la surface de la Terre",
+         "fichier": "geographie/l08.json",
+         "exercices": 5
+        },
+        {
+         "id": "geographie-6e-09",
+         "titre": "Les mouvements de la Terre et leurs conséquences",
+         "fichier": "geographie/l09.json",
          "exercices": 5
         }
        ]
